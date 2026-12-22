@@ -1,0 +1,1349 @@
+[
+ {
+  "id": "P01",
+  "quand": "2026-12-30 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "01_one-swipe.jpg"
+  ],
+  "texte": "One swipe. That's the whole step.\nA soft balm stick with PDRN and collagen, for skin that looks dewy and feels hydrated.\nSave this for your next low-effort morning.\n\n#kbeauty #balmstick #dewyskin #skincaretexture",
+  "ia": true,
+  "alt": "A thick swipe of pink balm across a cream background."
+ },
+ {
+  "id": "P02",
+  "quand": "2026-12-30 09:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "02_meet-the-pink-stick.jpg"
+  ],
+  "texte": "Meet the pink stick.\nTwist, swipe, tap. Cheeks, smile lines, neck, lips.\nUnder makeup or on top of it. Link in bio.\n\n#kbeauty #skincarestick #dewyskin #multibalm",
+  "ia": true,
+  "alt": "A pink danchel balm stick on a round frosted glass base, in window light."
+ },
+ {
+  "id": "P03",
+  "quand": "2026-12-30 11:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "03_skin-that-looks-awake.jpg"
+  ],
+  "texte": "For the mornings your alarm won.\nWhat makes your skin look awake: sleep, water, or a little glow?\n\n#dewyskin #glowyskin #kbeautyskincare #morningskin",
+  "ia": true,
+  "alt": "Profile portrait of a woman with dewy skin on a pink background."
+ },
+ {
+  "id": "P04",
+  "quand": "2026-12-30 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "04_where-to-swipe.jpg"
+  ],
+  "texte": "Not sure where it goes? Start here:\nForehead. Cheeks. Smile lines. Neck.\nThen tap with your fingertips until it melts in. Patch test first if your skin is sensitive.\nSave this one.\n\n#skincaretips #kbeauty #balmstick #skincareroutine",
+  "ia": true,
+  "alt": "Portrait of a woman with four labels: forehead, cheeks, smile lines, neck."
+ },
+ {
+  "id": "P05",
+  "quand": "2026-12-30 14:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "05_twist-swipe-tap.jpg"
+  ],
+  "texte": "Three moves. That's the routine.\n1. Twist the base.\n2. Swipe where skin feels dry.\n3. Tap until it melts in.\nSend this to a friend who hates long routines.\n\n#skincareroutine #easyskincare #kbeauty #balmstick",
+  "ia": true,
+  "alt": "A hand with a stripe of balm on a pink background."
+ },
+ {
+  "id": "P06",
+  "quand": "2026-12-30 15:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "06_last-step-every-night.jpg"
+  ],
+  "texte": "Serum, cream, then this.\nLast step, lights off.\nWhat's the last thing you put on your skin at night?\n\n#nightroutine #kbeautyroutine #skincarestick #dewyskin",
+  "ia": true,
+  "alt": "An open pink balm stick lying on midnight-blue satin."
+ },
+ {
+  "id": "R01",
+  "quand": "2026-12-30 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "01_one-swipe.mp4"
+  ],
+  "texte": "One swipe.\nA soft balm stick for skin that feels hydrated and looks dewy.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_01_one-swipe.jpg"
+ },
+ {
+  "id": "P07",
+  "quand": "2026-12-30 18:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "07_always-in-the-bag.jpg"
+  ],
+  "texte": "Keys. Sunglasses. Pink stick.\nFor the 3 pm moment when your skin feels dry. Goes over makeup too.\nWhat's always in yours?\n\n#whatsinmybag #kbeauty #balmstick #everydaybag",
+  "ia": true,
+  "alt": "A pink balm stick on linen, next to a handbag, keys and sunglasses."
+ },
+ {
+  "id": "P08",
+  "quand": "2026-12-30 19:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "08_its-not-filler.jpg"
+  ],
+  "texte": "Let's be clear: it's not filler.\nFiller is a medical procedure. This is a balm.\nIt helps skin feel hydrated and look smoother and dewier. No needles, and no big promises.\nQuestions? Ask us below.\n\n#honestskincare #kbeauty #skincaretalk #balmstick",
+  "ia": false,
+  "alt": "Large navy text on pink: It's not filler."
+ },
+ {
+  "id": "P09",
+  "quand": "2026-12-30 20:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "09_buy-one-get-one.jpg"
+  ],
+  "texte": "One for the bathroom. One for the bag.\nBuy one pink stick, get one free. Free shipping.\nLink in bio.\n\n#kbeauty #skincaredeals #balmstick #dewyskin",
+  "ia": true,
+  "alt": "Two pink danchel balm sticks side by side on a pale pink background."
+ },
+ {
+  "id": "P10",
+  "quand": "2026-12-31 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "10_what-is-pdrn.jpg"
+  ],
+  "texte": "PDRN = small pieces of DNA, often taken from salmon.\nIn skincare, it is used in hydrating formulas.\nOn top of the skin, it is not the same as an injection at a clinic.\nSave this for the next time you read a label.\n\n#skincareroutine #skincaretips #balmstick #kbeautyskincare",
+  "ia": true,
+  "alt": "Water drops and a small pink smear on cream paper, with the text What is PDRN?"
+ },
+ {
+  "id": "P11",
+  "quand": "2026-12-31 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "11_mornings-made-easy.jpg"
+  ],
+  "texte": "Wash. Cream. Swipe.\nDone before the coffee is ready.\nHow long is your morning routine, honestly?\n\n#skincareshelfie #kbeautyskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on a stone shelf, next to a pink towel and a glass of water."
+ },
+ {
+  "id": "R02",
+  "quand": "2026-12-31 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "02_pdrn-10-seconds.mp4"
+  ],
+  "texte": "PDRN, in 10 seconds.\nPDRN means small pieces of DNA, often taken from salmon. In a balm, it stays on top of the skin. It is not a clinic treatment.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_02_pdrn-10-seconds.jpg"
+ },
+ {
+  "id": "P12",
+  "quand": "2026-12-31 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "12_smile-lines-welcome.jpg"
+  ],
+  "texte": "Smile lines mean you laughed.\nWe're not here to delete them. Just to help skin feel hydrated and look dewy.\nTag someone who makes you laugh too hard.\n\n#realskin #dewyskin #glowyskin #kbeauty",
+  "ia": true,
+  "alt": "A smiling woman with grey-blond hair, eyes closed, in front of a pink wall."
+ },
+ {
+  "id": "R03",
+  "quand": "2026-12-31 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "03_its-not-filler.mp4"
+  ],
+  "texte": "It's not filler.\nFiller is a medical procedure. This is a balm. It helps skin feel hydrated and look smoother.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": false,
+  "couverture": "c_03_its-not-filler.jpg"
+ },
+ {
+  "id": "P13",
+  "quand": "2027-01-01 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "13_new-year-same-skin.jpg"
+  ],
+  "texte": "No \"new year, new skin\" here.\nYour skin is fine. It might just want a little more glow.\nWhat's one skincare habit you're keeping this year?\n\n#skincarequotes #realskin #kbeautyskincare #glowyskin",
+  "ia": false,
+  "alt": "Pink text on navy: New year. Same skin. More glow."
+ },
+ {
+  "id": "P14",
+  "quand": "2027-01-01 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "14_balm-not-cream.jpg"
+  ],
+  "texte": "No pump. No jar. No sticky fingers.\nJust a balm you swipe on and tap in.\nBalm or cream: which team are you?\n\n#skincaretexture #satisfyingskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "An S-shaped swirl of thick pink balm on a pink background."
+ },
+ {
+  "id": "R09",
+  "quand": "2027-01-01 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "09_dont-rub-it-in.mp4"
+  ],
+  "texte": "Don't rub it in.\nOne light layer. Then tap with one finger.\nThat's how you keep the dewy finish.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_09_dont-rub-it-in.jpg"
+ },
+ {
+  "id": "P15",
+  "quand": "2027-01-01 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "15_3-pm-glow.jpg"
+  ],
+  "texte": "3 pm. Cold coffee. Dry cheeks.\nOne swipe, a few taps, back to work.\nSend this to your desk neighbour.\n\n#easyskincare #busymornings #balmstick #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on a cream desk, with a laptop, a navy notebook and an iced coffee."
+ },
+ {
+  "id": "R04",
+  "quand": "2027-01-01 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "04_where-does-it-go.mp4"
+  ],
+  "texte": "Where does it go?\nForehead, cheeks, smile lines, neck. Swipe lightly, then tap.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_04_where-does-it-go.jpg"
+ },
+ {
+  "id": "P16",
+  "quand": "2027-01-02 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "16_something-pink-arrived.jpg"
+  ],
+  "texte": "The best kind of delivery is a pink one.\nBuy one stick, get one free. Free shipping.\nLink in bio.\n\n#giftideas #kbeautyskincare #skincarestick #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick in an open cream box with pink tissue paper."
+ },
+ {
+  "id": "P17",
+  "quand": "2027-01-02 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "17_balm-or-cream.jpg"
+  ],
+  "texte": "Cream: lighter, for the whole face.\nBalm: richer, for the small areas that feel dry.\nYou can use both. Cream first, balm last.\nSave this one.\n\n#skincareroutine #skincaretips #balmstick #kbeautyskincare",
+  "ia": false,
+  "alt": "Two columns comparing cream and balm on a pale pink background."
+ },
+ {
+  "id": "C01",
+  "quand": "2027-01-02 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "C01_dont-follow-her.mp4"
+  ],
+  "texte": "She's not prettier than you.\nIt's skincare, not filler. Where it goes, how to tap it, and when to use it.\nBuy 1, get 1 free. Link in bio.\n\n#kbeauty #balmstick #dewyskin #pdrn",
+  "ia": true,
+  "couverture": null
+ },
+ {
+  "id": "P18",
+  "quand": "2027-01-02 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "18_10-grams-of-glow.jpg"
+  ],
+  "texte": "10 g. One hand. Zero mess.\nCheeks, smile lines, neck, lips.\nMeet the pink stick at the link in bio.\n\n#kbeauty #skincarestick #multibalm #dewyskin",
+  "ia": true,
+  "alt": "An open pink danchel stick next to its cap on a cream background."
+ },
+ {
+  "id": "R05",
+  "quand": "2027-01-02 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "05_which-one-goes-last.mp4"
+  ],
+  "texte": "Which one goes last?\nThin to thick is the easy rule. Serum, cream, then balm.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_05_which-one-goes-last.jpg"
+ },
+ {
+  "id": "P19",
+  "quand": "2027-01-03 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "19_over-makeup-yes.jpg"
+  ],
+  "texte": "Yes, you can use it over makeup.\nUse very little. Tap, don't rub, so your base stays in place.\nHave you tried balm over makeup?\n\n#honestskincare #skincaretalk #kbeauty #dewyskin",
+  "ia": false,
+  "alt": "Navy text on pink: Over makeup? Yes."
+ },
+ {
+  "id": "P20",
+  "quand": "2027-01-03 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "20_slow-sunday.jpg"
+  ],
+  "texte": "Today's plan: none.\nClean face, a little balm, back to bed.\nWhat does your slow Sunday look like?\n\n#nightroutine #kbeautyroutine #eveningskincare #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on linen sheets, next to a pink blanket and a book."
+ },
+ {
+  "id": "R06",
+  "quand": "2027-01-03 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "06_balm-or-cream.mp4"
+  ],
+  "texte": "Balm or cream?\nCream for the whole face. Balm for the small areas that feel dry.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_06_balm-or-cream.jpg"
+ },
+ {
+  "id": "P21",
+  "quand": "2027-01-03 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "21_dont-forget-your-neck.jpg"
+  ],
+  "texte": "Your face gets everything. Your neck gets the leftovers.\nSwipe upwards, then tap.\nBe honest: do you moisturise your neck?\n\n#skincareroutine #easyskincare #skincaretips #balmstick",
+  "ia": true,
+  "alt": "Close-up of a woman's neck with a dewy stripe of balm."
+ },
+ {
+  "id": "R07",
+  "quand": "2027-01-03 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "07_last-step.mp4"
+  ],
+  "texte": "Last step.\nThe last step of the night. Then phone down.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_07_last-step.jpg"
+ },
+ {
+  "id": "P22",
+  "quand": "2027-01-04 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "22_monday-but-dewy.jpg"
+  ],
+  "texte": "You can't skip Monday.\nYou can look a little more awake for it.\nHow's your Monday face today?\n\n#honestskincare #skincaretalk #kbeauty #dewyskin",
+  "ia": false,
+  "alt": "Navy text on pale pink: Monday, but dewy."
+ },
+ {
+  "id": "P23",
+  "quand": "2027-01-04 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "23_pink-on-stone.jpg"
+  ],
+  "texte": "Just a little pink, on a quiet morning.\nTwist, swipe, tap.\nLink in bio.\n\n#kbeauty #skincarestick #multibalm #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on a pale stone block, with a soft leaf shadow."
+ },
+ {
+  "id": "R08",
+  "quand": "2027-01-04 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "08_3-pm-again.mp4"
+  ],
+  "texte": "3 pm. Again.\nFor the moment when skin feels dry and the coffee is cold.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_08_3-pm-again.jpg"
+ },
+ {
+  "id": "P24",
+  "quand": "2027-01-04 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "24_serum-cream-balm.jpg"
+  ],
+  "texte": "Thin to thick. That's the only rule.\n1. Serum\n2. Cream\n3. Balm\nSave it for tonight.\n\n#skincaretips #skincareingredients #kbeauty #skincare101",
+  "ia": true,
+  "alt": "Three skincare textures in a row, serum, cream and pink balm, next to a pink danchel stick."
+ },
+ {
+  "id": "R10",
+  "quand": "2027-01-04 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "10_cheeks-first.mp4"
+  ],
+  "texte": "Cheeks first.\nSwipe from the middle of the cheek to the ear.\nThen ten soft taps.\nSend this to a friend.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_10_cheeks-first.jpg"
+ },
+ {
+  "id": "P25",
+  "quand": "2027-01-05 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "25_glow-has-no-age.jpg"
+  ],
+  "texte": "20, 40, 65.\nDewy skin looks good on everyone.\nTag a woman whose glow you love.\n\n#dewyskin #glowyskin #skincareover40 #kbeautyskincare",
+  "ia": true,
+  "alt": "Portrait of a woman in her sixties with silver hair on a cream background."
+ },
+ {
+  "id": "P26",
+  "quand": "2027-01-05 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "26_texture-up-close.jpg"
+  ],
+  "texte": "Zoom in. A little closer.\nThat's balm, not cream.\nSatisfying or not? Tell us.\n\n#kbeauty #balmstick #skincaretexture #dewyskin",
+  "ia": true,
+  "alt": "Extreme close-up of pink balm with soft ridges."
+ },
+ {
+  "id": "C02",
+  "quand": "2027-01-05 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "C02_the-pink-stick-explained.mp4"
+  ],
+  "texte": "The pink stick, explained.\nWhat PDRN is. Balm or cream. And which one goes last.\nSave this for your next skincare night.\n\n#kbeauty #balmstick #dewyskin #pdrn",
+  "ia": true,
+  "couverture": null
+ },
+ {
+  "id": "P27",
+  "quand": "2027-01-05 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "27_in-the-gym-bag-too.jpg"
+  ],
+  "texte": "After the shower, skin can feel tight.\nOne swipe on the cheeks, a few taps, and go.\nWhat's always in your gym bag?\n\n#easyskincare #busymornings #balmstick #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on a wood floor, next to a cream gym bag, a towel and a water bottle."
+ },
+ {
+  "id": "R11",
+  "quand": "2027-01-05 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "11_under-eyes-go-light.mp4"
+  ],
+  "texte": "Under eyes? Go light.\nThe skin here is thin, so keep it light.\nOne small swipe, then tap. Keep the balm out of your eyes.\nFollow for more simple skincare.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_11_under-eyes-go-light.jpg"
+ },
+ {
+  "id": "P28",
+  "quand": "2027-01-06 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "28_tap-dont-rub.jpg"
+  ],
+  "texte": "Rubbing moves the product around.\nTapping keeps it where you put it.\nTen soft taps. That's it.\nTry it tonight.\n\n#howtoskincare #dewyskin #kbeauty #skincaretips",
+  "ia": true,
+  "alt": "Two fingertips tapping balm on the back of a hand."
+ },
+ {
+  "id": "P29",
+  "quand": "2027-01-06 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "29_one-for-you-one-for-her.jpg"
+  ],
+  "texte": "Buy one, get one free.\nKeep one. Give one to your sister, your mum or your best friend.\nLink in bio.\n\n#giftideas #kbeautyskincare #skincarestick #dewyskin",
+  "ia": true,
+  "alt": "Two pink danchel sticks side by side, next to a navy ribbon."
+ },
+ {
+  "id": "R12",
+  "quand": "2027-01-06 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "12_three-moves.mp4"
+  ],
+  "texte": "Three moves.\nSwipe the cheeks. Swipe the lips. Tap it in.\nThat's the whole thing.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_12_three-moves.jpg"
+ },
+ {
+  "id": "P30",
+  "quand": "2027-01-06 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "30_skin-first-makeup-second.jpg"
+  ],
+  "texte": "Makeup sits better on skin that feels hydrated.\nSwipe, tap, wait one minute, then start.\nDo you prep your skin before makeup?\n\n#skincarequotes #realskin #kbeautyskincare #glowyskin",
+  "ia": false,
+  "alt": "Navy text on pink: Skin first. Makeup second."
+ },
+ {
+  "id": "R13",
+  "quand": "2027-01-06 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "13_two-hands-ten-taps.mp4"
+  ],
+  "texte": "Two hands. Ten taps.\nSwipe first. Then use both hands and tap until the balm melts in.\nSend this to a friend.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_13_two-hands-ten-taps.jpg"
+ },
+ {
+  "id": "P31",
+  "quand": "2027-01-07 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "31_what-is-collagen.jpg"
+  ],
+  "texte": "Collagen is a protein your body makes.\nIn skincare, hydrolyzed collagen means small pieces of it.\nIt sits on the surface of the skin and helps hold moisture.\nIt doesn't replace your own collagen. Save this.\n\n#skincareroutine #skincaretips #balmstick #kbeautyskincare",
+  "ia": true,
+  "alt": "Pale pink silk threads on cream paper, with the text What is collagen?"
+ },
+ {
+  "id": "P32",
+  "quand": "2027-01-07 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "32_lights-off-balm-on.jpg"
+  ],
+  "texte": "Last step of the day.\nThree swipes, a few taps, phone on silent.\nWhat time do you really go to bed?\n\n#selfcaresunday #nightroutine #balmstick #slowliving",
+  "ia": true,
+  "alt": "A pink danchel stick on a dark blue bedside table."
+ },
+ {
+  "id": "R14",
+  "quand": "2027-01-07 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "14_smile-then-swipe.mp4"
+  ],
+  "texte": "Smile. Then swipe.\nSmile to see where the line sits. Relax. Swipe. Tap.\nThe line can stay. We like it.\nFollow for more simple skincare.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_14_smile-then-swipe.jpg"
+ },
+ {
+  "id": "P33",
+  "quand": "2027-01-07 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "33_small-enough-to-travel.jpg"
+  ],
+  "texte": "10 g. Smaller than your phone.\nIt goes in the pouch, the pocket or the carry-on.\nWhere are you going next?\n\n#skincareshelfie #kbeautyskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "A pink danchel stick next to a plain passport cover and a scarf."
+ },
+ {
+  "id": "R15",
+  "quand": "2027-01-07 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "15_cheeks-lips-go.mp4"
+  ],
+  "texte": "Cheeks. Lips. Go.\nOne stick for two spots.\nFor mornings when you have no time.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_15_cheeks-lips-go.jpg"
+ },
+ {
+  "id": "P34",
+  "quand": "2027-01-08 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "34_friday-skin.jpg"
+  ],
+  "texte": "Emails closed. Shoulders down. Glow on.\nWhat's the plan tonight: out or in?\n\n#realskin #dewyskin #glowyskin #kbeauty",
+  "ia": true,
+  "alt": "Portrait of a young woman with dewy skin in warm evening light."
+ },
+ {
+  "id": "P35",
+  "quand": "2027-01-08 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "35_less-talk-more-glow.jpg"
+  ],
+  "texte": "A pink balm stick.\nYou swipe it. You tap it. That's the whole speech.\n\n#skincarequotes #realskin #kbeautyskincare #glowyskin",
+  "ia": false,
+  "alt": "Pink text on navy: Less talk. More glow."
+ },
+ {
+  "id": "R16",
+  "quand": "2027-01-08 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "16_parked-two-minutes.mp4"
+  ],
+  "texte": "Parked. Two minutes.\nFor the two minutes before you walk in.\nParked first, always.\nSend this to a friend.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_16_parked-two-minutes.jpg"
+ },
+ {
+  "id": "P36",
+  "quand": "2027-01-08 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "36_five-minutes-before-dinner.jpg"
+  ],
+  "texte": "Hair: okay. Outfit: okay.\nCheeks: one quick swipe on the high points, then tap.\nWhat's your five-minute trick?\n\n#whatsinmybag #everydayskincare #kbeauty #balmstick",
+  "ia": true,
+  "alt": "A pink danchel stick next to gold earrings and a pocket mirror."
+ },
+ {
+  "id": "R17",
+  "quand": "2027-01-08 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "17_warm-fingers-help.mp4"
+  ],
+  "texte": "Warm fingers help.\nRub your fingertips together for a few seconds before you tap.\nA warm balm is easier to spread.\nFollow for more simple skincare.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_17_warm-fingers-help.jpg"
+ },
+ {
+  "id": "P37",
+  "quand": "2027-01-09 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "37_one-thin-layer.jpg"
+  ],
+  "texte": "More balm isn't more glow.\nStart with one thin layer. Add a second one only if skin still feels dry.\nSave this tip.\n\n#kbeauty #balmstick #skincaretexture #dewyskin",
+  "ia": true,
+  "alt": "A very thin, see-through layer of pink balm."
+ },
+ {
+  "id": "P38",
+  "quand": "2027-01-09 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "38_day-or-night-both.jpg"
+  ],
+  "texte": "Day: a light swipe on the cheeks, after sunscreen has set.\nNight: a little more, as the last step.\nWhen do you use yours?\n\n#skincaretips #skincareingredients #kbeauty #skincare101",
+  "ia": true,
+  "alt": "A split image, cream on the left and navy on the right."
+ },
+ {
+  "id": "R18",
+  "quand": "2027-01-09 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "18_buy-one-get-one.mp4"
+  ],
+  "texte": "Buy one. Get one free.\nOne for home. One for your bag. Or one for a friend.\nFree shipping. Link in bio.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_18_buy-one-get-one.jpg"
+ },
+ {
+  "id": "P39",
+  "quand": "2027-01-09 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "39_the-pink-on-your-shelf.jpg"
+  ],
+  "texte": "Some things go in the drawer.\nThis one stays out.\nShow us your shelf.\n\n#kbeauty #skincarestick #multibalm #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on a wooden shelf, with a small vase and folded towels."
+ },
+ {
+  "id": "R19",
+  "quand": "2027-01-09 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "19_your-alarm-won.mp4"
+  ],
+  "texte": "POV: your alarm won.\nFor the mornings that start with snooze.\nHow many times did you press it today?\nSend this to a friend.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_19_your-alarm-won.jpg"
+ },
+ {
+  "id": "P40",
+  "quand": "2027-01-10 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "40_sunday-reset.jpg"
+  ],
+  "texte": "Warm shower. Clean towel. Fresh sheets.\nThen a little balm where skin feels dry.\nWhat's in your Sunday reset?\n\n#nightroutine #kbeautyroutine #eveningskincare #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on the edge of a bath with a pink towel."
+ },
+ {
+  "id": "P41",
+  "quand": "2027-01-10 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "41_not-on-your-eyelids.jpg"
+  ],
+  "texte": "A quick rule: keep balm off your eyelids and out of your eyes.\nCheeks, smile lines and neck are the easy places to start.\nIf your skin stings, rinse and stop.\n\n#skincareroutine #easyskincare #skincaretips #balmstick",
+  "ia": false,
+  "alt": "A simple line drawing of an eye with the lid area marked to avoid."
+ },
+ {
+  "id": "R20",
+  "quand": "2027-01-10 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "20_last-step-of-the-day.mp4"
+  ],
+  "texte": "Last step of the day.\nCream first. Balm on the small areas that feel dry.\nThen phone down.\nFollow for more simple skincare.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_20_last-step-of-the-day.jpg"
+ },
+ {
+  "id": "P42",
+  "quand": "2027-01-10 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "42_laugh-its-allowed.jpg"
+  ],
+  "texte": "Skin moves. That's its job.\nLaugh first. Worry later.\nWhat made you laugh this week?\n\n#dewyskin #glowyskin #skincareover40 #kbeautyskincare",
+  "ia": true,
+  "alt": "A woman in her forties laughing in front of a pink wall."
+ },
+ {
+  "id": "R29",
+  "quand": "2027-01-10 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "29_dry-spots-start-there.mp4"
+  ],
+  "texte": "Dry spots? Start there.\nYou don't need balm everywhere.\nStart where your skin feels dry, tap, and leave it alone.\nFollow for more simple skincare.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_29_dry-spots-start-there.jpg"
+ },
+ {
+  "id": "P43",
+  "quand": "2027-01-11 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "43_thirsty-skin.jpg"
+  ],
+  "texte": "Tight after a shower? Flaky under makeup?\nIt may simply need more moisture.\nCream first, a little balm on top.\nWhere does your skin feel dry?\n\n#honestskincare #skincaretalk #kbeauty #dewyskin",
+  "ia": false,
+  "alt": "Navy text on cream: Thirsty skin?"
+ },
+ {
+  "id": "P44",
+  "quand": "2027-01-11 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "44_twist-a-little-not-a-lot.jpg"
+  ],
+  "texte": "Only bring up a few millimetres.\nToo much balm out of the tube can bend or break.\nTwist it back down, then close the cap.\n\n#skincareroutine #easyskincare #skincaretips #balmstick",
+  "ia": true,
+  "alt": "An open pink danchel stick with a curved arrow around its base."
+ },
+ {
+  "id": "R30",
+  "quand": "2027-01-11 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "30_read-the-label.mp4"
+  ],
+  "texte": "Read the label.\nWhat's on our stick: PDRN, collagen, 10 g (0.35 oz).\nAlways check the full ingredient list before you try something new.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_30_read-the-label.jpg"
+ },
+ {
+  "id": "P45",
+  "quand": "2027-01-11 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "45_what-is-niacinamide.jpg"
+  ],
+  "texte": "Niacinamide is a form of vitamin B3.\nYou'll find it in serums, creams and balms.\nMany people use it for skin that looks more even.\nSave this for your next label check.\n\n#skincareroutine #skincaretips #balmstick #kbeautyskincare",
+  "ia": true,
+  "alt": "White powder and a drop of water on pink paper."
+ },
+ {
+  "id": "R31",
+  "quand": "2027-01-11 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "31_skin-day-today.mp4"
+  ],
+  "texte": "Skin day today.\nNo plans, no makeup. One light layer of balm for a dewy finish.\nSend this to a friend.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_31_skin-day-today.jpg"
+ },
+ {
+  "id": "P46",
+  "quand": "2027-01-12 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "46_the-desk-drawer-one.jpg"
+  ],
+  "texte": "Pens. Charger. Snacks. Pink stick.\nThe drawer knows what matters.\nWhat's hiding in yours?\n\n#easyskincare #busymornings #balmstick #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick in an open desk drawer with a pen and a notebook."
+ },
+ {
+  "id": "P47",
+  "quand": "2027-01-12 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "47_three-swipes.jpg"
+  ],
+  "texte": "One, two, three.\nWhich one is the most satisfying: 1, 2 or 3?\n\n#skincaretexture #satisfyingskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "Three parallel swipes of pink balm seen from above."
+ },
+ {
+  "id": "R32",
+  "quand": "2027-01-12 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "32_press-dont-pull.mp4"
+  ],
+  "texte": "Press. Don't pull.\nTwo fingers, light pressure, no dragging.\nWorks on the cheeks too.\nFollow for more simple skincare.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_32_press-dont-pull.jpg"
+ },
+ {
+  "id": "P48",
+  "quand": "2027-01-12 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "48_two-sticks-one-price.jpg"
+  ],
+  "texte": "Buy one, get one free. Free shipping.\nOne at home, one in your bag.\nLink in bio.\n\n#giftideas #kbeautyskincare #skincarestick #dewyskin",
+  "ia": true,
+  "alt": "Two pink danchel sticks on a cream base."
+ },
+ {
+  "id": "R33",
+  "quand": "2027-01-12 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "33_balm-goes-last.mp4"
+  ],
+  "texte": "Balm goes last.\nThin to thick is the easy rule.\nSerum, cream, then balm on the small areas.\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_33_balm-goes-last.jpg"
+ },
+ {
+  "id": "P49",
+  "quand": "2027-01-13 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "49_smile-then-swipe.jpg"
+  ],
+  "texte": "Smile to see where the line sits.\nRelax. Swipe lightly along it. Tap.\nThat's the trick.\n\n#howtoskincare #dewyskin #kbeauty #skincaretips",
+  "ia": true,
+  "alt": "A woman with short curly hair smiling, with a soft swipe of balm on her cheek."
+ },
+ {
+  "id": "P50",
+  "quand": "2027-01-13 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "50_dewy-or-oily.jpg"
+  ],
+  "texte": "Dewy: soft shine on the high points.\nOily: shine everywhere.\nWant dewy? Put balm on the cheekbones, not the forehead or nose.\n\n#skincareroutine #skincaretips #balmstick #kbeautyskincare",
+  "ia": true,
+  "alt": "Two circles comparing a satin shine and an oily shine."
+ },
+ {
+  "id": "R34",
+  "quand": "2027-01-13 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "34_sunglasses-off.mp4"
+  ],
+  "texte": "Sunglasses off.\nBalm on. Ready.\nThis balm is not a sunscreen, so keep using your SPF.\nSend this to a friend.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_34_sunglasses-off.jpg"
+ },
+ {
+  "id": "P51",
+  "quand": "2027-01-13 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "51_cap-off-glow-on.jpg"
+  ],
+  "texte": "The best sound of the morning: click.\nTwist, swipe, tap.\nLink in bio.\n\n#skincareshelfie #kbeautyskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "An open pink danchel stick with its cap beside it."
+ },
+ {
+  "id": "R35",
+  "quand": "2027-01-13 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "35_bare-face-kind-of-day.mp4"
+  ],
+  "texte": "Bare face kind of day.\nCheeks, lips, tap, go.\nWho else is skipping makeup today?\nFollow for more simple skincare.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_35_bare-face-kind-of-day.jpg"
+ },
+ {
+  "id": "P52",
+  "quand": "2027-01-14 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "52_bare-skin-day.jpg"
+  ],
+  "texte": "No foundation. No filter.\nJust skin that feels hydrated.\nMakeup or bare skin today?\n\n#realskin #dewyskin #glowyskin #kbeauty",
+  "ia": true,
+  "alt": "Portrait of a woman with freckles and no makeup."
+ },
+ {
+  "id": "P53",
+  "quand": "2027-01-14 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "53_whats-missing-in-your-bag.jpg"
+  ],
+  "texte": "Phone. Keys. Wallet. Lip balm. And…?\nFinish the list in the comments.\n\n#skincarequotes #realskin #kbeautyskincare #glowyskin",
+  "ia": false,
+  "alt": "Navy text on pale pink: What's missing in your bag?"
+ },
+ {
+  "id": "R36",
+  "quand": "2027-01-14 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "36_wait-its-pink.mp4"
+  ],
+  "texte": "Wait. It's pink?\nPink stick. Pink balm.\nWould you pick it for the colour alone?\nSave this for later.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_36_wait-its-pink.jpg"
+ },
+ {
+  "id": "P54",
+  "quand": "2027-01-14 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "54_from-stick-to-skin.jpg"
+  ],
+  "texte": "Stick. Swipe. Skin.\nThree words, one small habit.\nSend this to someone who loves simple routines.\n\n#kbeauty #balmstick #skincaretexture #dewyskin",
+  "ia": true,
+  "alt": "An open pink danchel stick next to a soft swipe of balm."
+ },
+ {
+  "id": "R37",
+  "quand": "2027-01-14 21:00",
+  "type": "REELS",
+  "fichiers": [
+   "37_slow-taps.mp4"
+  ],
+  "texte": "Slow taps.\nA slow one for the end of the day.\nSwipe once, then tap both sides. No rush.\nSend this to a friend.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_37_slow-taps.jpg"
+ },
+ {
+  "id": "P55",
+  "quand": "2027-01-15 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "55_weekend-bag-packed.jpg"
+  ],
+  "texte": "Two outfits. One pair of shoes. One pink stick.\nLight packing is a talent.\nWhat do you always forget?\n\n#whatsinmybag #everydayskincare #kbeauty #balmstick",
+  "ia": true,
+  "alt": "A pink danchel stick in an open cream suitcase with a sweater and a navy shirt."
+ },
+ {
+  "id": "P56",
+  "quand": "2027-01-15 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "56_patch-test-first.jpg"
+  ],
+  "texte": "New product? Try a small spot on your inner arm first.\nWait 24 hours.\nIf it burns, itches or turns red, don't use it.\nSave this for every new product.\n\n#skincaretips #skincareingredients #kbeauty #skincare101",
+  "ia": true,
+  "alt": "A small circle of balm on the inside of a forearm."
+ },
+ {
+  "id": "R38",
+  "quand": "2027-01-15 17:00",
+  "type": "REELS",
+  "fichiers": [
+   "38_lips-feel-dry.mp4"
+  ],
+  "texte": "Lips feel dry?\nOne swipe on the lips when they feel dry.\nSmall enough for any bag.\nFollow for more simple skincare.\n\n#kbeauty #balmstick #dewyskin #skincareroutine",
+  "ia": true,
+  "couverture": "c_38_lips-feel-dry.jpg"
+ },
+ {
+  "id": "P57",
+  "quand": "2027-01-15 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "57_after-the-party.jpg"
+  ],
+  "texte": "Makeup off first. Always.\nThen cream. Then a little balm.\nAre you a remove-your-makeup person? Be honest.\n\n#nightroutine #kbeautyroutine #eveningskincare #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on a dark dressing table at night, with pearls and a ribbon."
+ },
+ {
+  "id": "P58",
+  "quand": "2027-01-16 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "58_pink-hour.jpg"
+  ],
+  "texte": "That one minute when everything turns pink.\nSave this for your mood board.\n\n#kbeauty #skincarestick #multibalm #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick in front of a wall in sunset light."
+ },
+ {
+  "id": "P59",
+  "quand": "2027-01-16 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "59_clean-hands-clean-stick.jpg"
+  ],
+  "texte": "Wash your hands. Start with a clean face.\nAfter use, wipe the top with a tissue and close the cap.\nAnd don't share it. Sorry, friends.\n\n#skincareroutine #easyskincare #skincaretips #balmstick",
+  "ia": true,
+  "alt": "Two clean wet hands on a folded cream towel."
+ },
+ {
+  "id": "P60",
+  "quand": "2027-01-16 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "60_shipping-free.jpg"
+  ],
+  "texte": "Shipping is free on the pink stick.\nTracking and delivery times are on our site.\nQuestions before you order? Ask us here.\n\n#kbeauty #skincaredeals #balmstick #dewyskin",
+  "ia": true,
+  "alt": "A closed cream parcel with a navy ribbon."
+ },
+ {
+  "id": "P61",
+  "quand": "2027-01-17 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "61_sunday-face.jpg"
+  ],
+  "texte": "Wet hair. Robe. No plans.\nThe best face of the week.\nWho else is still in a robe?\n\n#dewyskin #glowyskin #skincareover40 #kbeautyskincare",
+  "ia": true,
+  "alt": "A woman with wet hair in a cream robe."
+ },
+ {
+  "id": "P62",
+  "quand": "2027-01-17 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "62_winter-skin-or-summer-skin.jpg"
+  ],
+  "texte": "It's cold in New York and hot in Sydney.\nCold and dry air: a little more balm.\nHot day: less balm, and sunscreen always.\nWhich one are you in right now?\n\n#skincaretips #skincareingredients #kbeauty #skincare101",
+  "ia": true,
+  "alt": "A split image with frost on one side and sand on the other."
+ },
+ {
+  "id": "P63",
+  "quand": "2027-01-17 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "63_look-at-that-swirl.jpg"
+  ],
+  "texte": "No caption needed.\nOkay, one: we could watch this all day.\n\n#skincaretexture #satisfyingskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "A spiral of pink balm seen from above."
+ },
+ {
+  "id": "P64",
+  "quand": "2027-01-18 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "64_keep-it-simple.jpg"
+  ],
+  "texte": "Cleanse. Cream. Balm. Sunscreen in the morning.\nThat's a routine.\nHow many steps is yours?\n\n#skincarequotes #realskin #kbeautyskincare #glowyskin",
+  "ia": false,
+  "alt": "Cream text on navy: Keep it simple."
+ },
+ {
+  "id": "P65",
+  "quand": "2027-01-18 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "65_coffee-keys-balm.jpg"
+  ],
+  "texte": "The three things you need before the door closes.\nWhat's your third one?\n\n#easyskincare #busymornings #balmstick #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick next to a coffee cup and keys on an entry table."
+ },
+ {
+  "id": "P66",
+  "quand": "2027-01-18 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "66_true-or-false.jpg"
+  ],
+  "texte": "\"PDRN in a balm works like PDRN at a clinic.\"\nFalse. One stays on the surface of your skin. The other is a medical treatment.\nWant more true or false? Say yes below.\n\n#skincareroutine #skincaretips #balmstick #kbeautyskincare",
+  "ia": false,
+  "alt": "Text on cream: True or false?"
+ },
+ {
+  "id": "P67",
+  "quand": "2027-01-19 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "67_made-to-be-seen.jpg"
+  ],
+  "texte": "Too pretty for a drawer.\nTwist, swipe, tap.\nLink in bio.\n\n#skincareshelfie #kbeautyskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "A large close view of the pink danchel stick."
+ },
+ {
+  "id": "P68",
+  "quand": "2027-01-19 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "68_cheeks-first.jpg"
+  ],
+  "texte": "Not sure where to start? Cheeks.\nOne swipe from the middle towards the ear. Tap.\nThen see how your skin feels.\n\n#howtoskincare #dewyskin #kbeauty #skincaretips",
+  "ia": true,
+  "alt": "Profile of a silver-haired woman with a thin line of balm on her cheek."
+ },
+ {
+  "id": "P69",
+  "quand": "2027-01-19 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "69_ask-us-anything.jpg"
+  ],
+  "texte": "Texture? Shipping? How to use it?\nAsk below. We answer with what we know, and we say so when we don't.\n\n#skincarequotes #realskin #kbeautyskincare #glowyskin",
+  "ia": false,
+  "alt": "Navy text on pink: Ask us anything."
+ },
+ {
+  "id": "P70",
+  "quand": "2027-01-20 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "70_give-one-keep-one.jpg"
+  ],
+  "texte": "Buy one, get one free.\nBecause good things are nicer in twos.\nTag the person who gets the second one.\nLink in bio.\n\n#giftideas #kbeautyskincare #skincarestick #dewyskin",
+  "ia": true,
+  "alt": "A hand holding out a pink danchel stick."
+ },
+ {
+  "id": "P71",
+  "quand": "2027-01-20 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "71_fresh-not-flawless.jpg"
+  ],
+  "texte": "Pores. Little marks. A good day anyway.\nFresh is enough.\nSend this to someone who needs it.\n\n#realskin #dewyskin #glowyskin #kbeauty",
+  "ia": true,
+  "alt": "Portrait of a woman with visible natural skin texture."
+ },
+ {
+  "id": "P72",
+  "quand": "2027-01-20 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "72_stick-or-jar.jpg"
+  ],
+  "texte": "Stick: quick, clean, easy to carry.\nJar: more product, better at home.\nBoth are fine. Which one do you finish first?\n\n#skincaretips #skincareingredients #kbeauty #skincare101",
+  "ia": true,
+  "alt": "A pink danchel stick next to an open jar of cream."
+ },
+ {
+  "id": "P73",
+  "quand": "2027-01-21 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "73_phone-down-balm-on.jpg"
+  ],
+  "texte": "Ten more minutes of scrolling won't help.\nOkay, finish this post first.\nThen lights off.\n\n#nightroutine #kbeautyroutine #eveningskincare #dewyskin",
+  "ia": true,
+  "alt": "A phone face down next to a pink danchel stick on navy sheets."
+ },
+ {
+  "id": "P74",
+  "quand": "2027-01-21 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "74_soft-edges.jpg"
+  ],
+  "texte": "The quiet side of a swipe.\nWould you save this as a wallpaper?\n\n#kbeauty #balmstick #skincaretexture #dewyskin",
+  "ia": true,
+  "alt": "The soft edge of a pink balm swipe, very close."
+ },
+ {
+  "id": "P75",
+  "quand": "2027-01-21 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "75_pink-meets-blue.jpg"
+  ],
+  "texte": "Our two favourite colours.\nWhich one are you: pink or blue?\n\n#kbeauty #skincarestick #multibalm #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on a navy block."
+ },
+ {
+  "id": "P76",
+  "quand": "2027-01-22 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "76_window-seat-skin.jpg"
+  ],
+  "texte": "Cabin air is dry.\nA little balm on the cheeks before landing can help skin feel better.\nWindow or aisle?\n\n#whatsinmybag #everydayskincare #kbeauty #balmstick",
+  "ia": true,
+  "alt": "A pink danchel stick on a tray table by a plane window."
+ },
+ {
+  "id": "P77",
+  "quand": "2027-01-22 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "77_how-much-is-enough.jpg"
+  ],
+  "texte": "One swipe per area.\nIf it feels heavy, you used too much.\nIf it still feels dry, add a little.\nSave this.\n\n#skincaretips #skincareingredients #kbeauty #skincare101",
+  "ia": true,
+  "alt": "Three balm swipes in different sizes."
+ },
+ {
+  "id": "P78",
+  "quand": "2027-01-22 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "78_real-skin-has-texture.jpg"
+  ],
+  "texte": "Pores are normal. Lines are normal.\nSkin isn't supposed to look like glass all day.\nAgree?\n\n#honestskincare #skincaretalk #kbeauty #dewyskin",
+  "ia": false,
+  "alt": "Navy text on cream: Real skin has texture."
+ },
+ {
+  "id": "P79",
+  "quand": "2027-01-23 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "79_lips-yes-lightly.jpg"
+  ],
+  "texte": "One light swipe, then press your lips together.\nIf your lips are cracked or sore, wait until they feel better.\nLip balm person: yes or no?\n\n#skincareroutine #easyskincare #skincaretips #balmstick",
+  "ia": true,
+  "alt": "Close-up of softly balmed lips."
+ },
+ {
+  "id": "P80",
+  "quand": "2027-01-23 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "80_your-saturday-two-for-one.jpg"
+  ],
+  "texte": "Buy one pink stick, get one free. Free shipping.\nLink in bio.\n\n#kbeauty #skincaredeals #balmstick #dewyskin",
+  "ia": true,
+  "alt": "Two pink danchel sticks on linen next to a cup."
+ },
+ {
+  "id": "P81",
+  "quand": "2027-01-23 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "81_sunlit.jpg"
+  ],
+  "texte": "Morning light, dewy cheeks.\nSunscreen first, always.\nMorning person or not?\n\n#realskin #dewyskin #glowyskin #kbeauty",
+  "ia": true,
+  "alt": "A woman in her fifties in soft window light."
+ },
+ {
+  "id": "P82",
+  "quand": "2027-01-24 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "82_early-night.jpg"
+  ],
+  "texte": "In bed before 10.\nThat's not boring. That's luxury.\nWhat time is an early night for you?\n\n#selfcaresunday #nightroutine #balmstick #slowliving",
+  "ia": false,
+  "alt": "A pink danchel stick on a cream window sill, with a navy night sky and a crescent moon."
+ },
+ {
+  "id": "P83",
+  "quand": "2027-01-24 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "83_morning-in-three-steps.jpg"
+  ],
+  "texte": "1. Cleanse.\n2. Cream, then sunscreen.\n3. A little balm on the cheekbones.\nSave it for tomorrow.\n\n#skincareroutine #skincaretips #balmstick #kbeautyskincare",
+  "ia": true,
+  "alt": "Three numbered morning steps on pale pink."
+ },
+ {
+  "id": "P84",
+  "quand": "2027-01-24 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "84_still-life-in-pink.jpg"
+  ],
+  "texte": "A pear, a cloth, a pink stick.\nSave it for your mood board.\n\n#skincareshelfie #kbeautyskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "A still life with a pink danchel stick, a pear and cream fabric."
+ },
+ {
+  "id": "P85",
+  "quand": "2027-01-25 08:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "85_not-magic-just-balm.jpg"
+  ],
+  "texte": "It won't change your face.\nIt helps skin feel hydrated and look dewy.\nWe're okay with that. Are you?\n\n#skincarequotes #realskin #kbeautyskincare #glowyskin",
+  "ia": false,
+  "alt": "Navy text on pink: Not magic. Just balm."
+ },
+ {
+  "id": "P86",
+  "quand": "2027-01-25 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "86_one-last-swipe.jpg"
+  ],
+  "texte": "Every good thing has a soft ending.\nTurn the sound on in our Reels for this one.\n\n#skincaretexture #satisfyingskincare #balmstick #glowyskin",
+  "ia": true,
+  "alt": "The end of a pink balm swipe on cream."
+ },
+ {
+  "id": "P87",
+  "quand": "2027-01-25 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "87_on-the-bathroom-shelf.jpg"
+  ],
+  "texte": "Put it where you'll see it.\nThat's how a habit starts.\nWhat's always on your shelf?\n\n#easyskincare #busymornings #balmstick #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on a bathroom shelf next to a toothbrush."
+ },
+ {
+  "id": "P88",
+  "quand": "2027-01-26 08:00",
+  "type": "CAROUSEL",
+  "fichiers": [
+   "88_five-questions-five-answers_1.jpg",
+   "88_five-questions-five-answers_2.jpg",
+   "88_five-questions-five-answers_3.jpg",
+   "88_five-questions-five-answers_4.jpg",
+   "88_five-questions-five-answers_5.jpg",
+   "88_five-questions-five-answers_6.jpg"
+  ],
+  "texte": "1. Is it filler? No, it's a balm.\n2. Over makeup? Yes, tap it lightly.\n3. Day or night? Both.\n4. Sensitive skin? Patch test first.\n5. Where do I start? Cheeks.\nSave this and ask us number six.\n\n#skincareroutine #skincaretips #balmstick #kbeautyskincare",
+  "ia": false,
+  "alt": "Text on pale pink: Five questions, five answers."
+ },
+ {
+  "id": "P89",
+  "quand": "2027-01-26 12:30",
+  "type": "IMAGE",
+  "fichiers": [
+   "89_tell-us-the-truth.jpg"
+  ],
+  "texte": "Tried the pink stick? Tell us what you like, and what you don't.\nWe read everything.\n\n#skincarequotes #realskin #kbeautyskincare #glowyskin",
+  "ia": false,
+  "alt": "Navy text on pink: Tell us the truth."
+ },
+ {
+  "id": "P90",
+  "quand": "2027-01-26 19:00",
+  "type": "IMAGE",
+  "fichiers": [
+   "90_see-you-tomorrow-skin.jpg"
+  ],
+  "texte": "Thirty days of small habits.\nSwipe, tap, sleep.\nWhat do you want to see next month?\n\n#nightroutine #kbeautyroutine #eveningskincare #dewyskin",
+  "ia": true,
+  "alt": "A pink danchel stick on navy satin."
+ }
+]

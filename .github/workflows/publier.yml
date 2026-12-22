@@ -1,0 +1,25 @@
+name: Publier sur Instagram
+on:
+  schedule: [{cron: "7,22,37,52 * * * *"}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: publier, cancel-in-progress: false}
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publier
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MEDIA_BASE: ${{ vars.MEDIA_BASE }}
+          PUBLIER: ${{ vars.PUBLIER }}
+        run: python3 publier.py
+      - name: Garder la trace
+        if: always()
+        run: |
+          [ -f etat.json ] || exit 0
+          git add etat.json && git diff --cached --quiet && exit 0
+          git -c user.name=robot -c user.email=robot@users.noreply.github.com commit -m "Publication faite"
+          git push
